@@ -56,13 +56,16 @@ export class AuthController{
         }
     }
 
-    async logout(req: Request,res: Response)
+    async logout(req: Request, res: Response)
     {
-        res.clearCookie("token");
+        res.clearCookie("token", {
+            httpOnly: true,
+            secure: false,
+            sameSite: "lax",
+        });
 
         res.json({
             success: true,
         });
     }
-
 }

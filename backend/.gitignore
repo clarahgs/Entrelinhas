@@ -160,3 +160,5 @@ vite.config.ts.timestamp-*
 # SQLite database
 *.db
 *.db-journal
+cookies.txt
+cookies2.txt
