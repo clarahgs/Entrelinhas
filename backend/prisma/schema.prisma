@@ -1,8 +1,3 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
-
-// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
-// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
 
 generator client {
   provider = "prisma-client"
@@ -13,23 +8,42 @@ datasource db {
   provider = "sqlite"
 }
 
-model Filme  {
-  id        Int  @id @default(autoincrement())    
-  titulo    String         
-  imagem    String
-  nota      Float    
-
-  userId    Int
-  user      User @relation(fields: [userId], references: [id])
-  createdAt DateTime @default(now())
-}
-
 model User {
   id        Int      @id @default(autoincrement())
   email     String   @unique
-  senha     String   
-
-  filmes    Filme[]
-
+  senha     String
+  livros    Livro[]
   createdAt DateTime @default(now())
+}
+
+model Livro {
+  id            Int      @id @default(autoincrement())
+  titulo        String
+  autor         String
+  capa          String
+  genero        String?
+  sinopse       String?
+  totalPaginas  Int?
+  paginaAtual   Int      @default(0)
+  status        String   @default("QUERO_LER")
+  avaliacao     Int?
+  opiniao       String?
+
+  userId        Int
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  frases        Frase[]
+  createdAt     DateTime @default(now())
+}
+
+model Frase {
+  id          Int      @id @default(autoincrement())
+  texto       String
+  pagina      Int?
+  comentario String?
+
+  livroId     Int
+  livro       Livro    @relation(fields: [livroId], references: [id], onDelete: Cascade)
+
+  createdAt   DateTime @default(now())
 }
