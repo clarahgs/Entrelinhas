@@ -1,0 +1,112 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  box-shadow: 0 0.1rem 0.5rem rgba(27, 35, 51, 0.08);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1.1rem rgba(27, 35, 51, 0.14);
+}
+
+.card-capa {
+  position: relative;
+  display: block;
+}
+
+.card-img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  display: block;
+  object-fit: cover;
+}
+
+.card-sem-capa {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--borda);
+  color: var(--suave);
+}
+
+.selo {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.6rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 99px;
+  font-size: 0.8rem;
+  background: white;
+  color: var(--tinta);
+}
+
+.selo-LENDO { background: var(--marca); }
+.selo-CONCLUIDO { background: var(--verde); color: white; }
+.selo-PAUSADO { background: var(--borda); }
+
+.card h2 {
+  font-size: 1.05rem;
+  padding: 1rem 1rem 0.25rem;
+  line-height: 1.4;
+  min-height: 3.2rem;
+}
+
+.card p {
+  padding: 0 1rem;
+  color: var(--suave);
+  margin-bottom: 0.75rem;
+}
+
+.card-progresso {
+  padding: 0 1rem 1rem;
+}
+
+.card-progresso .progresso-texto {
+  padding: 0;
+  margin-bottom: 0;
+}
+
+.btn-acoes {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0 1rem 1rem;
+  margin-top: auto;
+}
+
+.btn-acoes a {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  background: var(--destaque);
+  color: white;
+  padding: 0.6rem;
+  border-radius: 6px;
+  transition: opacity 0.2s;
+}
+
+.btn-acoes a:hover {
+  opacity: 0.5;
+}
+
+.btn-acoes button {
+  flex: 1;
+  border: none;
+  cursor: pointer;
+  background: var(--perigo);
+  color: white;
+  border-radius: 6px;
+  padding: 0.6rem;
+  font: inherit;
+}
+
+.btn-acoes button:hover {
+  opacity: 0.5;
+}

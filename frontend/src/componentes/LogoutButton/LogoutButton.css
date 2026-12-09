@@ -1,0 +1,14 @@
+.logout-btn {
+  background: transparent;
+  border: 1px solid var(--borda);
+  color: var(--suave);
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font: inherit;
+}
+
+.logout-btn:hover {
+  border-color: var(--perigo);
+  color: var(--perigo);
+}

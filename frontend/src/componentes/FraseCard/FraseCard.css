@@ -1,0 +1,57 @@
+.frase-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 0.1rem 0.5rem rgba(27, 35, 51, 0.08);
+}
+
+.frase-card blockquote {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  line-height: 1.9;
+}
+
+/* a frase aparece grifada, como num livro de verdade */
+.frase-texto {
+  background: linear-gradient(transparent 58%, var(--marca) 58%);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.frase-comentario {
+  margin-top: 0.75rem;
+  color: var(--suave);
+  font-style: italic;
+}
+
+.frase-info {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--suave);
+}
+
+.frase-acoes {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+.frase-acoes button {
+  border: 1px solid var(--borda);
+  background: transparent;
+  border-radius: 6px;
+  padding: 0.35rem 0.8rem;
+  cursor: pointer;
+  font: inherit;
+  color: var(--tinta);
+}
+
+.frase-acoes button:hover {
+  opacity: 0.6;
+}
+
+.frase-acoes .frase-excluir {
+  color: var(--perigo);
+}
