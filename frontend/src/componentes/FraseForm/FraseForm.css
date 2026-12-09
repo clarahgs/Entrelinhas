@@ -1,0 +1,23 @@
+.frase-form {
+  background: white;
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0.1rem 0.5rem rgba(27, 35, 51, 0.08);
+}
+
+.frase-form-linha {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 1rem;
+}
+
+.frase-form-botoes {
+  display: flex;
+  gap: 0.5rem;
+}
+
+@media (max-width: 520px) {
+  .frase-form-linha {
+    grid-template-columns: 1fr;
+  }
+}
